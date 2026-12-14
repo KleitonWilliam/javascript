@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teste de javascript</title>
+    <style>
+        h1 {
+            text-align: center;
+        }
+        div {
+            background-color: blue;
+            color: white;
+            height: 200px;
+            width: 200px;
+            text-align: center;
+            margin: 0 auto;
+            font: normal 3em Arial, sans-serif;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+    <H1>Teste de javascript</H1>
+    <div>Olá!</div>
+    <script>
+        var h1 = document.querySelector('div');
+        h1.addEventListener('click', function() {
+            h1.innerText = 'Vermelho';
+            h1.style.backgroundColor = 'red';
+        });
+        h1.addEventListener('mouseenter', function() {
+            h1.innerText = 'Verde';
+            h1.style.backgroundColor = 'green';
+        });
+        h1.addEventListener('mouseout', function() {
+            h1.innerText = 'Azul'
+            h1.style.backgroundColor = 'blue';
+        });
+        h1.addEventListener('mousedown', function() {
+            h1.innerText = 'Roxo';
+            h1.style.backgroundColor = 'purple';
+        });
+    </script>
+</body>
+</html>
